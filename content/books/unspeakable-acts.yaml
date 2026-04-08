@@ -1,0 +1,102 @@
+title: Unspeakable Acts
+subtitle: "Women, Art, and Sexual Violence in the 1970s"
+publishYear: 2019
+publisher: Thames & Hudson
+amazonUrl: "https://www.amazon.com/Unspeakable-Acts-Nancy-Princenthal/dp/0500023050"
+hasMicrosite: true
+metaDescription: "Unspeakable Acts: Women, Art, and Sexual Violence in the 1970s by Nancy Princenthal — chosen as one of the best art books of 2019 by the New York Times."
+coverImage: /books/unspeakable-acts-coverimage.jpeg
+coverImageAlt: Unspeakable Acts book cover
+introText: >-
+  Unspeakable Acts was chosen as one of the best art books of 2019 by Holland
+  Cotter in the New York Times.
+introLinkLabel: one of the best art books of 2019 by Holland Cotter in the New York Times
+introLinkUrl: "https://www.nytimes.com/2019/12/05/arts/design/best-art-books-2019.html"
+slides:
+  - discriminant: quote
+    value:
+      quoteText: Nancy Princenthal speaks of the unspeakable brilliantly, illuminating the heroic efforts of women artists who dared to make visible what patriarchal culture insisted on hiding.
+      attribution: "Lucy R. Lippard, writer and activist"
+      ctaLabel: Buy on Amazon
+      ctaUrl: "https://www.amazon.com/Unspeakable-Acts-Nancy-Princenthal/dp/0500023050"
+  - discriminant: image
+    value:
+      caption: ""
+  - discriminant: quote
+    value:
+      quoteText: "Unspeakable Acts is an important and urgent book. Princenthal's deep knowledge of the feminist art movement of the 1970s, her understanding of the psychological dimensions of sexual violence, and her sensitivity as a writer make this a profound and necessary contribution to art history."
+      attribution: "Siri Hustvedt, author of \"The Blazing World and Memories of the Future\""
+      ctaLabel: Buy on Amazon
+      ctaUrl: "https://www.amazon.com/Unspeakable-Acts-Nancy-Princenthal/dp/0500023050"
+synopsis: >-
+  Sexual violence became a burning issue in the 1970s, when feminism made it
+  possible to speak about what had long been unspeakable. In *Unspeakable Acts*,
+  Nancy Princenthal investigates how a generation of women artists responded to
+  this new cultural moment, creating works that grappled with rape, incest, and
+  domestic abuse in ways that were raw, politically charged, and formally
+  innovative. Surveying a wide range of media — including performance, video,
+  sculpture, painting, and photography — the book examines work by artists such
+  as Ana Mendieta, Hannah Wilke, Nancy Spero, Adrian Piper, and Joan Jonas,
+  among many others. Drawing on archival research, critical analysis, and
+  interviews, Princenthal shows how these artists challenged the silence around
+  sexual violence and transformed it into art that was both deeply personal and
+  broadly political. The book also addresses the reception of this work — how it
+  was shown, reviewed, and sometimes suppressed — and traces its lasting
+  influence on subsequent generations of artists. *Unspeakable Acts* is an
+  essential account of a critical chapter in the history of feminist art and of
+  the ongoing struggle to bear witness to violence against women.
+advancePraise:
+  - quote: >-
+      Unspeakable Acts is an important and urgent book. Princenthal's deep
+      knowledge of the feminist art movement of the 1970s, her understanding of
+      the psychological dimensions of sexual violence, and her sensitivity as a
+      writer make this a profound and necessary contribution to art history.
+    attribution: "Siri Hustvedt, author of \"The Blazing World and Memories of the Future\""
+  - quote: >-
+      Nancy Princenthal speaks of the unspeakable brilliantly, illuminating the
+      heroic efforts of women artists who dared to make visible what patriarchal
+      culture insisted on hiding.
+    attribution: Lucy R. Lippard, writer and activist
+  - quote: >-
+      An essential and courageous work of feminist art history that recovers and
+      honors artists who took enormous risks to bring sexual violence into the
+      public sphere.
+    attribution: "Johanna Fateman, Ed., Last Days at Hot Slit: The Radical Feminism of Andrea Dworkin"
+internalReviews:
+  - source: KIRKUS
+    subtitle: A potent study of feminist art and activism of the 1970s.
+    body: >-
+      Princenthal, a contributing editor at *Art in America*, offers a scholarly
+      but accessible survey of the ways women artists of the 1970s confronted
+      sexual violence — rape, incest, and harassment — in their work. The book
+      opens with a broad overview of the era's feminist politics and then
+      proceeds thematically, examining performance art, video, photography,
+      painting, and sculpture. The author's research is impressive: she
+      interviewed many of the artists discussed and draws on a wide range of
+      critical and archival sources. Her prose is clear and measured, and she is
+      scrupulous about placing individual works in their historical and political
+      contexts.
+
+
+      Among the artists considered are Ana Mendieta, Hannah Wilke, Nancy Spero,
+      Adrian Piper, and Joan Jonas. Princenthal is especially good on the
+      tensions between the personal and the political, and between aesthetic
+      ambition and activist intent, that animated so much of this work. She is
+      also attentive to the ways in which race and class inflected feminist art
+      practice, and to the complex reception history of works that were sometimes
+      dismissed, misread, or ignored.
+
+
+      The book is richly illustrated and includes extensive notes and a
+      bibliography. Princenthal's account is measured and judicious, but she does
+      not shy away from the discomfort that this art was designed to provoke. A
+      concise and vital view of art and social change.
+externalReviews:
+  - label: The New Republic
+    url: "https://newrepublic.com/article/155293/vivien-green-fryd-nancy-princenthal-feminist-performance-artists-book-review"
+  - label: The New York Times
+    url: "https://www.nytimes.com/2019/10/24/books/review-unspeakable-acts-nancy-princenthal.html"
+externalExcerpts:
+  - label: Art In America
+    url: "https://www.artinamericamagazine.com/news-features/news/nancy-spero-unspeakable-acts-art-sexual-violence/"
+eventsEnabled: false
