@@ -63,7 +63,7 @@ export default async function BookHomePage(props: PageProps<'/books/[slug]'>) {
     <div className="bgded overlay" id="top">
       <Header
         logoTitle="Nancy Princenthal"
-        logoHref={`/books/${slug}`}
+        logoHref="/"
         nav={nav}
       />
       <div id="pageintro" className="hoc clear">

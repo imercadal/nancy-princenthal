@@ -39,7 +39,7 @@ export default async function BookSynopsisPage(
       <div className="bgded overlay" id="top">
         <Header
           logoTitle="Nancy Princenthal"
-          logoHref={`/books/${slug}`}
+          logoHref="/"
           nav={nav}
         />
         <Breadcrumb

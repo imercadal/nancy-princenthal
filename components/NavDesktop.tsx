@@ -2,15 +2,31 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { useRef, useState } from 'react'
 import type { NavItem } from '@/lib/nav'
 
 function NavItemEl({ item }: { item: NavItem }) {
   const pathname = usePathname()
   const isActive = item.href ? pathname === item.href : false
+  const [isOpen, setIsOpen] = useState(false)
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  const handleMouseEnter = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current)
+    setIsOpen(true)
+  }
+
+  const handleMouseLeave = () => {
+    closeTimer.current = setTimeout(() => setIsOpen(false), 150)
+  }
 
   if (item.children) {
     return (
-      <li>
+      <li
+        data-open={isOpen || undefined}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+      >
         <span className="nav-label">{item.label}</span>
         <ul>
           {item.children.map((child) => (
